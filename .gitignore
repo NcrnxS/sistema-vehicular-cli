@@ -1,0 +1,6 @@
+*.o
+*.bin
+*.exe
+*.out
+Debug/
+Release/
